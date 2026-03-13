@@ -1,0 +1,30 @@
+{
+  "providerName": "Villa TV Altagracia",
+  "lastUpdated": "2024-03-21T12:00:00+00:00",
+  "language": "es",
+  "liveFeeds": [
+    {
+      "id": "villatv-vivo",
+      "title": "Villa TV Altagracia - En Vivo",
+      "shortDescription": "La televisión de aquí. Transmisión en vivo desde Villa Altagracia.",
+      "longDescription": "Disfruta de la mejor programación de Villa Altagracia: noticias, cultura y entretenimiento local directamente en tu televisor.",
+      "thumbnail": "https://i.imgur.com/TuLogoAqui.png",
+      "branding": {
+        "playlist": "Villa TV",
+        "item": "En Vivo"
+      },
+      "content": {
+        "dateAdded": "2024-03-21T12:00:00+00:00",
+        "videos": [
+          {
+            "url": "https://inliveserver.com:1936/10016/10016/playlist.m3u8",
+            "quality": "HD",
+            "videoType": "HLS"
+          }
+        ],
+        "duration": 0,
+        "language": "es"
+      }
+    }
+  ]
+}
